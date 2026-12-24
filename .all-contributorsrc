@@ -14,7 +14,9 @@
         "bug",
         "ideas",
         "tool",
-        "code"
+        "code",
+        "infra",
+        "doc"
       ]
     }
   ],
