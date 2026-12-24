@@ -47,8 +47,4 @@ yarn start
 
 <!-- You can remove this notice if you don't want it 🙂 no worries! -->
 
-> 💙 This package was templated with [`stoptalking`](https://github.com/JoshuaKGoldberg/stoptalking).
-
-<!-- You can remove this notice if you don't want it 🙂 no worries! -->
-
-> 💙 This package was templated with [`stoptalking`](https://github.com/JoshuaKGoldberg/stoptalking).
+> 💝 This package was templated with [`create-typescript-app`](https://github.com/JoshuaKGoldberg/create-typescript-app) using the [Bingo framework](https://create.bingo).
